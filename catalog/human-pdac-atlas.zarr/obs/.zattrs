@@ -1,0 +1,26 @@
+{
+  "encoding-type": "dataframe",
+  "encoding-version": "0.2.0",
+  "_index": "_index",
+  "column-order": [
+    "Dataset",
+    "Sample_ID",
+    "Technology",
+    "Tissue",
+    "Condition",
+    "Treatment",
+    "TreatmentType",
+    "TreatmentStatus",
+    "Sex",
+    "Age",
+    "Diabetes",
+    "Is_Core",
+    "Level_1",
+    "Level_2",
+    "Level_3",
+    "Level_4",
+    "EMT category",
+    "total_counts",
+    "cellucid_original_position"
+  ]
+}

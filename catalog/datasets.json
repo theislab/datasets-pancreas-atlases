@@ -1,0 +1,16 @@
+{
+  "schema": 2,
+  "default": "human-pdac-atlas",
+  "datasets": [
+    {
+      "id": "human-pdac-atlas",
+      "name": "Human PDAC atlas",
+      "path": "human-pdac-atlas.zarr/"
+    },
+    {
+      "id": "hpca",
+      "name": "Human pancreas atlas (HPCA)",
+      "path": "hpca.zarr/"
+    }
+  ]
+}

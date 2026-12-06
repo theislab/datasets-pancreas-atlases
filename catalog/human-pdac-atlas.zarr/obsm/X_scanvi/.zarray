@@ -1,0 +1,25 @@
+{
+  "shape": [
+    1078316,
+    10
+  ],
+  "chunks": [
+    6553,
+    10
+  ],
+  "dtype": "<f4",
+  "fill_value": 0.0,
+  "order": "C",
+  "filters": [
+    {
+      "id": "shuffle",
+      "elementsize": 4
+    }
+  ],
+  "dimension_separator": ".",
+  "compressor": {
+    "id": "zlib",
+    "level": 6
+  },
+  "zarr_format": 2
+}

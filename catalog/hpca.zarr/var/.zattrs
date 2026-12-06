@@ -1,0 +1,11 @@
+{
+  "encoding-type": "dataframe",
+  "encoding-version": "0.2.0",
+  "_index": "_index",
+  "column-order": [
+    "ensembl_id",
+    "highly_variable",
+    "Cell_Markers",
+    "Cell_Markers_Detail"
+  ]
+}
